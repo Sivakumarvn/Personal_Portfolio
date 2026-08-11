@@ -1,0 +1,516 @@
+/* =============================================
+   SKILLS SECTION
+   ============================================= */
+
+.skills {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 5%;
+  background: #060614;
+  color: #fff;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* =============================================
+   ANIMATED BACKGROUND
+   ============================================= */
+
+/* ── Floating Particles (Stars) ── */
+.skills__particles {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.skills__particle {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+  animation: particleFloat linear infinite;
+}
+
+/* Generate 20 unique particles via nth-child */
+.skills__particle:nth-child(1)  { left: 5%;   top: 10%; width: 2px; height: 2px; animation-duration: 18s; animation-delay: 0s; }
+.skills__particle:nth-child(2)  { left: 12%;  top: 85%; width: 1.5px; height: 1.5px; animation-duration: 22s; animation-delay: -2s; }
+.skills__particle:nth-child(3)  { left: 20%;  top: 30%; width: 3px; height: 3px; animation-duration: 15s; animation-delay: -4s; opacity: 0.4; }
+.skills__particle:nth-child(4)  { left: 28%;  top: 65%; width: 1px; height: 1px; animation-duration: 20s; animation-delay: -1s; }
+.skills__particle:nth-child(5)  { left: 35%;  top: 15%; width: 2px; height: 2px; animation-duration: 25s; animation-delay: -6s; }
+.skills__particle:nth-child(6)  { left: 42%;  top: 90%; width: 2.5px; height: 2.5px; animation-duration: 17s; animation-delay: -3s; opacity: 0.5; }
+.skills__particle:nth-child(7)  { left: 50%;  top: 45%; width: 1.5px; height: 1.5px; animation-duration: 23s; animation-delay: -8s; }
+.skills__particle:nth-child(8)  { left: 58%;  top: 20%; width: 2px; height: 2px; animation-duration: 19s; animation-delay: -5s; }
+.skills__particle:nth-child(9)  { left: 65%;  top: 75%; width: 1px; height: 1px; animation-duration: 21s; animation-delay: -7s; }
+.skills__particle:nth-child(10) { left: 72%;  top: 40%; width: 3px; height: 3px; animation-duration: 16s; animation-delay: -2s; opacity: 0.35; }
+.skills__particle:nth-child(11) { left: 78%;  top: 5%;  width: 1.5px; height: 1.5px; animation-duration: 24s; animation-delay: -9s; }
+.skills__particle:nth-child(12) { left: 85%;  top: 60%; width: 2px; height: 2px; animation-duration: 18s; animation-delay: -4s; }
+.skills__particle:nth-child(13) { left: 90%;  top: 25%; width: 1px; height: 1px; animation-duration: 20s; animation-delay: -6s; }
+.skills__particle:nth-child(14) { left: 95%;  top: 80%; width: 2.5px; height: 2.5px; animation-duration: 22s; animation-delay: -1s; opacity: 0.45; }
+.skills__particle:nth-child(15) { left: 8%;   top: 50%; width: 2px; height: 2px; animation-duration: 26s; animation-delay: -3s; }
+.skills__particle:nth-child(16) { left: 30%;  top: 92%; width: 1.5px; height: 1.5px; animation-duration: 19s; animation-delay: -7s; }
+.skills__particle:nth-child(17) { left: 48%;  top: 8%;  width: 1px; height: 1px; animation-duration: 21s; animation-delay: -5s; }
+.skills__particle:nth-child(18) { left: 60%;  top: 55%; width: 2px; height: 2px; animation-duration: 17s; animation-delay: -8s; opacity: 0.5; }
+.skills__particle:nth-child(19) { left: 75%;  top: 35%; width: 2.5px; height: 2.5px; animation-duration: 23s; animation-delay: -2s; }
+.skills__particle:nth-child(20) { left: 88%;  top: 70%; width: 1.5px; height: 1.5px; animation-duration: 20s; animation-delay: -9s; }
+
+@keyframes particleFloat {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(-80px) translateX(30px);
+    opacity: 0.6;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-160px) translateX(-20px);
+    opacity: 0;
+  }
+}
+
+/* ── Twinkling Stars ── */
+.skills__stars {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.skills__star {
+  position: absolute;
+  width: 1.5px;
+  height: 1.5px;
+  border-radius: 50%;
+  background: #fff;
+  animation: twinkle ease-in-out infinite;
+}
+
+.skills__star:nth-child(1)  { left: 3%;  top: 12%; animation-duration: 3s; animation-delay: 0s; }
+.skills__star:nth-child(2)  { left: 15%; top: 8%;  animation-duration: 4s; animation-delay: -1s; }
+.skills__star:nth-child(3)  { left: 25%; top: 22%; animation-duration: 3.5s; animation-delay: -2s; }
+.skills__star:nth-child(4)  { left: 38%; top: 5%;  animation-duration: 5s; animation-delay: -0.5s; }
+.skills__star:nth-child(5)  { left: 52%; top: 18%; animation-duration: 3s; animation-delay: -3s; }
+.skills__star:nth-child(6)  { left: 67%; top: 7%;  animation-duration: 4.5s; animation-delay: -1.5s; }
+.skills__star:nth-child(7)  { left: 78%; top: 28%; animation-duration: 3s; animation-delay: -2.5s; }
+.skills__star:nth-child(8)  { left: 88%; top: 14%; animation-duration: 4s; animation-delay: -0.8s; }
+.skills__star:nth-child(9)  { left: 95%; top: 32%; animation-duration: 3.5s; animation-delay: -3.5s; }
+.skills__star:nth-child(10) { left: 10%; top: 88%; animation-duration: 5s; animation-delay: -2s; }
+.skills__star:nth-child(11) { left: 33%; top: 92%; animation-duration: 3s; animation-delay: -1s; }
+.skills__star:nth-child(12) { left: 55%; top: 85%; animation-duration: 4s; animation-delay: -3s; }
+.skills__star:nth-child(13) { left: 70%; top: 95%; animation-duration: 3.5s; animation-delay: -0.3s; }
+.skills__star:nth-child(14) { left: 92%; top: 82%; animation-duration: 4.5s; animation-delay: -2.2s; }
+.skills__star:nth-child(15) { left: 45%; top: 3%;  animation-duration: 3s; animation-delay: -4s; }
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.15; transform: scale(1); }
+  50%      { opacity: 1; transform: scale(1.5); }
+}
+
+/* ── Moving Gradient Orbs ── */
+.skills__bg-glow {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.06;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.skills__bg-glow--left {
+  top: -100px;
+  left: -150px;
+  background: #6c8cff;
+  animation: orbDrift1 12s ease-in-out infinite;
+}
+
+.skills__bg-glow--right {
+  bottom: -100px;
+  right: -150px;
+  background: #a477ff;
+  animation: orbDrift2 14s ease-in-out infinite;
+}
+
+@keyframes orbDrift1 {
+  0%, 100% { transform: translate(0, 0); }
+  33%      { transform: translate(60px, 40px); }
+  66%      { transform: translate(-30px, 70px); }
+}
+
+@keyframes orbDrift2 {
+  0%, 100% { transform: translate(0, 0); }
+  33%      { transform: translate(-50px, -30px); }
+  66%      { transform: translate(40px, -60px); }
+}
+
+/* ── Shooting Meteors ── */
+.skills__meteors {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.skills__meteor {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow:
+    0 0 4px 1px rgba(255, 255, 255, 0.6),
+    0 0 12px 2px rgba(108, 140, 255, 0.3);
+  opacity: 0;
+  animation: meteorShoot linear infinite;
+}
+
+
+.skills__meteor::after {
+  content: '';
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  width: 120px;
+  height: 1.5px;
+  transform: translateY(-50%);
+  background: linear-gradient(to right, rgba(255, 255, 255, 0.7), rgba(108, 140, 255, 0.3), transparent);
+  border-radius: 100px;
+}
+
+/* Start positions on the RIGHT, flying toward lower-left */
+.skills__meteor:nth-child(1) {
+  top: 5%;  right: 10%;
+  animation-duration: 3.1s;
+  animation-delay: 1s;
+}
+.skills__meteor:nth-child(1)::after { width: 100px; }
+
+.skills__meteor:nth-child(2) {
+  top: 15%; right: 30%;
+  animation-duration: 3.5s;
+  animation-delay: 4s;
+}
+.skills__meteor:nth-child(2)::after { width: 80px; }
+
+.skills__meteor:nth-child(3) {
+  top: 8%;  right: 55%;
+  animation-duration: 4.5s;
+  animation-delay: 7s;
+}
+.skills__meteor:nth-child(3)::after { width: 140px; }
+
+.skills__meteor:nth-child(4) {
+  top: 3%;  right: 5%;
+  animation-duration: 3.8s;
+  animation-delay: 10s;
+}
+.skills__meteor:nth-child(4)::after { width: 90px; }
+
+.skills__meteor:nth-child(5) {
+  top: 20%; right: 45%;
+  animation-duration: 3.4s;
+  animation-delay: 13s;
+}
+.skills__meteor:nth-child(5)::after { width: 110px; }
+
+.skills__meteor:nth-child(6) {
+  top: 10%; right: 20%;
+  animation-duration: 3s;
+  animation-delay: 5.5s;
+}
+.skills__meteor:nth-child(6)::after { width: 130px; }
+
+.skills__meteor:nth-child(7) {
+  top: 25%; right: 15%;
+  animation-duration: 3.2s;
+  animation-delay: 16s;
+}
+.skills__meteor:nth-child(7)::after { width: 95px; }
+
+.skills__meteor:nth-child(8) {
+  top: 12%; right: 65%;
+  animation-duration: 2.8s;
+  animation-delay: 8.5s;
+}
+.skills__meteor:nth-child(8)::after { width: 115px; }
+
+@keyframes meteorShoot {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(320deg);
+  }
+  2% {
+    opacity: 1;
+  }
+  15% {
+    opacity: 1;
+  }
+  30% {
+    opacity: 0;
+    transform: translate(-350px, 200px) rotate(320deg);
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* ── Dense Star Field ── */
+.skills__starfield {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(1px 1px at 10% 15%, rgba(255,255,255,0.5) 50%, transparent 100%),
+    radial-gradient(1px 1px at 20% 60%, rgba(255,255,255,0.4) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 30% 25%, rgba(255,255,255,0.6) 50%, transparent 100%),
+    radial-gradient(1px 1px at 40% 80%, rgba(255,255,255,0.3) 50%, transparent 100%),
+    radial-gradient(1px 1px at 55% 10%, rgba(255,255,255,0.45) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 65% 45%, rgba(255,255,255,0.5) 50%, transparent 100%),
+    radial-gradient(1px 1px at 75% 70%, rgba(255,255,255,0.35) 50%, transparent 100%),
+    radial-gradient(1px 1px at 85% 20%, rgba(255,255,255,0.55) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 92% 55%, rgba(255,255,255,0.4) 50%, transparent 100%),
+    radial-gradient(1px 1px at 5% 40%, rgba(255,255,255,0.3) 50%, transparent 100%),
+    radial-gradient(1px 1px at 15% 90%, rgba(255,255,255,0.45) 50%, transparent 100%),
+    radial-gradient(1px 1px at 48% 35%, rgba(255,255,255,0.35) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 60% 85%, rgba(255,255,255,0.5) 50%, transparent 100%),
+    radial-gradient(1px 1px at 70% 5%, rgba(255,255,255,0.4) 50%, transparent 100%),
+    radial-gradient(1px 1px at 82% 92%, rgba(255,255,255,0.35) 50%, transparent 100%),
+    radial-gradient(1px 1px at 25% 48%, rgba(255,255,255,0.3) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 38% 12%, rgba(255,255,255,0.55) 50%, transparent 100%),
+    radial-gradient(1px 1px at 95% 38%, rgba(255,255,255,0.4) 50%, transparent 100%),
+    radial-gradient(1px 1px at 52% 72%, rgba(255,255,255,0.3) 50%, transparent 100%),
+    radial-gradient(1px 1px at 8% 65%, rgba(255,255,255,0.45) 50%, transparent 100%);
+}
+
+/* ── Subtle Grid Lines ── */
+.skills__grid-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(108, 140, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(108, 140, 255, 0.03) 1px, transparent 1px);
+  background-size: 80px 80px;
+  mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.5) 0%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.5) 0%, transparent 70%);
+}
+
+/* =============================================
+   CONTENT
+   ============================================= */
+
+/* ── Container ── */
+.skills__container {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+  width: 100%;
+}
+
+/* ── Header ── */
+.skills__header {
+  text-align: center;
+}
+
+.skills__label {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: #6c8cff;
+}
+
+/* ── Grid ── */
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  width: 100%;
+}
+
+/* ── Card ── */
+.skills__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 28px 16px 22px;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  cursor: default;
+  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skills__card:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+/* ── Icon ── */
+.skills__icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.skills__icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* ── Name ── */
+.skills__name {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.88);
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+
+/* ── Skill Level Dots ── */
+.skills__dots {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 2px;
+}
+
+.skills__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.skills__dot--filled {
+  border-color: transparent;
+  transform: scale(1.05);
+}
+
+.skills__card:hover .skills__dot--filled {
+  transform: scale(1.2);
+}
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+
+@media (max-width: 768px) {
+  .skills {
+    padding: 80px 5%;
+    min-height: 100vh;
+  }
+
+  .skills__grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+
+  .skills__card {
+    padding: 20px 10px 16px;
+    border-radius: 12px;
+    gap: 8px;
+  }
+
+  .skills__icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .skills__name {
+    font-size: 0.75rem;
+  }
+
+  .skills__dot {
+    width: 5px;
+    height: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .skills__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .skills__container {
+    gap: 32px;
+  }
+}
+
+/* =============================================
+   LIGHT THEME OVERRIDES
+   ============================================= */
+[data-theme='light'] .skills {
+  background: #f0f4ff;
+  color: #1a1a24;
+}
+[data-theme='light'] .skills__particle {
+  background: rgba(0, 0, 0, 0.2);
+}
+[data-theme='light'] .skills__grid-bg {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+}
+[data-theme='light'] .skills__card {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+}
+[data-theme='light'] .skills__card:hover {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+[data-theme='light'] .skills__name {
+  color: #1a1a24;
+}
+[data-theme='light'] .skills__meteor {
+  background: #666;
+  box-shadow:
+    0 0 4px 1px rgba(0, 0, 0, 0.1),
+    0 0 12px 2px rgba(108, 140, 255, 0.2);
+}
+[data-theme='light'] .skills__meteor::after {
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.2), rgba(108, 140, 255, 0.2), transparent);
+}
+[data-theme='light'] .skills__label {
+  color: #0056b3;
+}
+[data-theme='light'] .skills__dot {
+  background: rgba(0, 0, 0, 0.1);
+  border-color: rgba(0, 0, 0, 0.08);
+}

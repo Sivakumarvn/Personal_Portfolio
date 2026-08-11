@@ -1,0 +1,359 @@
+/* =============================================
+   CSS THEME VARIABLES
+   ============================================= */
+
+:root,
+[data-theme='dark'] {
+  --bg:                    #000000;
+  --nav-bg-scrolled:       rgba(8, 8, 20, 0.78);
+  --nav-bg-mobile:         rgba(6, 6, 18, 0.92);
+  --nav-shadow:            0 1px 0 rgba(255,255,255,0.06), 0 4px 32px rgba(0,0,0,0.5);
+  --nav-border:            rgba(255, 255, 255, 0.06);
+  --logo-prefix:           rgba(255, 255, 255, 0.85);
+  --logo-name:             #ffffff;
+  --logo-accent:           #6c8cff;
+  --separator:             rgba(255, 255, 255, 0.2);
+  --link-color:            rgba(255, 255, 255, 0.65);
+  --link-hover-color:      #ffffff;
+  --link-hover-bg:         rgba(255, 255, 255, 0.06);
+  --link-active-color:     #ffffff;
+  --link-underline:        #6c8cff;
+  --icon-btn-color:        rgba(255, 255, 255, 0.75);
+  --icon-btn-hover-color:  #ffffff;
+  --icon-btn-hover-bg:     rgba(255, 255, 255, 0.08);
+  --hamburger-border:      rgba(108, 140, 255, 0.55);
+  --hamburger-hover-border:rgba(108, 140, 255, 0.9);
+  --hamburger-hover-bg:    rgba(108, 140, 255, 0.08);
+  --hamburger-bar:         rgba(255, 255, 255, 0.85);
+  --mobile-link-color:     rgba(255, 255, 255, 0.65);
+  --mobile-link-hover:     #ffffff;
+  --mobile-link-hover-bg:  rgba(255, 255, 255, 0.06);
+  --mobile-link-active:    #ffffff;
+  --mobile-link-active-bg: rgba(108, 140, 255, 0.1);
+}
+
+[data-theme='light'] {
+  --bg:                    #f5f5f7;
+  --nav-bg-scrolled:       rgba(255, 255, 255, 0.85);
+  --nav-bg-mobile:         rgba(255, 255, 255, 0.96);
+  --nav-shadow:            0 1px 0 rgba(0,0,0,0.08), 0 4px 24px rgba(0,0,0,0.1);
+  --nav-border:            rgba(0, 0, 0, 0.08);
+  --logo-prefix:           rgba(20, 20, 40, 0.9);
+  --logo-name:             #0d0d1a;
+  --logo-accent:           #4a6fff;
+  --separator:             rgba(0, 0, 0, 0.18);
+  --link-color:            rgba(20, 20, 40, 0.6);
+  --link-hover-color:      #0d0d1a;
+  --link-hover-bg:         rgba(0, 0, 0, 0.05);
+  --link-active-color:     #0d0d1a;
+  --link-underline:        #4a6fff;
+  --icon-btn-color:        rgba(20, 20, 40, 0.7);
+  --icon-btn-hover-color:  #0d0d1a;
+  --icon-btn-hover-bg:     rgba(0, 0, 0, 0.07);
+  --hamburger-border:      rgba(74, 111, 255, 0.5);
+  --hamburger-hover-border:rgba(74, 111, 255, 0.9);
+  --hamburger-hover-bg:    rgba(74, 111, 255, 0.07);
+  --hamburger-bar:         rgba(20, 20, 40, 0.85);
+  --mobile-link-color:     rgba(20, 20, 40, 0.65);
+  --mobile-link-hover:     #0d0d1a;
+  --mobile-link-hover-bg:  rgba(0, 0, 0, 0.05);
+  --mobile-link-active:    #0d0d1a;
+  --mobile-link-active-bg: rgba(74, 111, 255, 0.1);
+}
+
+/* =============================================
+   GLOBAL BODY THEME
+   ============================================= */
+
+body {
+  background-color: var(--bg);
+  transition: background-color 0.4s ease;
+}
+
+/* =============================================
+   NAVBAR STYLES
+   ============================================= */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 0 1.5rem;
+  transition: background 0.4s ease, backdrop-filter 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Frosted glass on scroll */
+.navbar--scrolled {
+  background: var(--nav-bg-scrolled);
+  backdrop-filter: blur(18px) saturate(1.6);
+  -webkit-backdrop-filter: blur(18px) saturate(1.6);
+  box-shadow: var(--nav-shadow);
+}
+
+.navbar__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+/* ── Logo ── */
+.navbar__logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.navbar__logo-prefix {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--logo-prefix);
+  letter-spacing: -0.02em;
+  transition: color 0.4s ease;
+}
+
+.navbar__logo-name {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--logo-name);
+  letter-spacing: -0.01em;
+  transition: color 0.4s ease;
+}
+
+.navbar__logo-accent {
+  color: var(--logo-accent);
+  transition: color 0.4s ease;
+}
+
+/* ── Center separator dot ── */
+.navbar__separator {
+  color: var(--separator);
+  font-size: 1.4rem;
+  user-select: none;
+  flex-shrink: 0;
+  transition: color 0.4s ease;
+}
+
+/* ── Nav Links ── */
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 1;
+  justify-content: center;
+}
+
+.navbar__link {
+  position: relative;
+  display: inline-block;
+  padding: 0.45rem 1rem;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--link-color);
+  text-decoration: none;
+  border-radius: 6px;
+  letter-spacing: 0.01em;
+  transition: color 0.25s ease, background 0.25s ease;
+}
+
+.navbar__link:hover {
+  color: var(--link-hover-color);
+  background: var(--link-hover-bg);
+}
+
+.navbar__link--active {
+  color: var(--link-active-color);
+}
+
+.navbar__active-bg {
+  position: absolute;
+  bottom: 0;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: var(--link-underline);
+  border-radius: 2px;
+}
+
+/* ── Right Controls ── */
+.navbar__controls {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+/* ── Theme Toggle Button ── */
+.navbar__icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: var(--icon-btn-color);
+  cursor: pointer;
+  transition: color 0.25s ease, background 0.25s ease;
+}
+
+.navbar__icon-btn:hover {
+  color: var(--icon-btn-hover-color);
+  background: var(--icon-btn-hover-bg);
+}
+
+.navbar__theme-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.navbar__theme-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Spin animation on toggle */
+@keyframes iconSpin {
+  0%   { transform: rotate(0deg) scale(0.7); opacity: 0.4; }
+  60%  { transform: rotate(200deg) scale(1.15); opacity: 1; }
+  100% { transform: rotate(180deg) scale(1); opacity: 1; }
+}
+
+.navbar__icon-btn--spin .navbar__theme-icon {
+  animation: iconSpin 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* ── Hamburger Button ── */
+.navbar__hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid var(--hamburger-border);
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+
+.navbar__hamburger:hover {
+  border-color: var(--hamburger-hover-border);
+  background: var(--hamburger-hover-bg);
+}
+
+.navbar__hamburger span {
+  display: block;
+  width: 17px;
+  height: 1.5px;
+  background: var(--hamburger-bar);
+  border-radius: 2px;
+  transition: transform 0.3s ease, opacity 0.3s ease, background 0.4s ease;
+  transform-origin: center;
+}
+
+/* Animate to X when open */
+.navbar__hamburger--open span:nth-child(1) {
+  transform: translateY(6.5px) rotate(45deg);
+}
+.navbar__hamburger--open span:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+.navbar__hamburger--open span:nth-child(3) {
+  transform: translateY(-6.5px) rotate(-45deg);
+}
+
+/* ── Mobile Menu ── */
+.navbar__mobile-menu {
+  display: none;
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease;
+  opacity: 0;
+  background: var(--nav-bg-mobile);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid var(--nav-border);
+}
+
+.navbar__mobile-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0.75rem 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.navbar__mobile-menu--open {
+  max-height: 320px;
+  opacity: 1;
+}
+
+.navbar__mobile-link {
+  display: block;
+  padding: 0.65rem 1rem;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--mobile-link-color);
+  text-decoration: none;
+  border-radius: 8px;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.navbar__mobile-link:hover {
+  color: var(--mobile-link-hover);
+  background: var(--mobile-link-hover-bg);
+}
+
+.navbar__mobile-link--active {
+  color: var(--mobile-link-active);
+  background: var(--mobile-link-active-bg);
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .navbar__links,
+  .navbar__separator {
+    display: none;
+  }
+
+  .navbar__mobile-menu {
+    display: block;
+  }
+
+  .navbar__hamburger {
+    display: flex;
+  }
+
+  .navbar,
+  .navbar--scrolled {
+    background: var(--nav-bg-scrolled);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow: var(--nav-shadow);
+  }
+}

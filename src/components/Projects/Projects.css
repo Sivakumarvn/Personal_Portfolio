@@ -1,0 +1,298 @@
+/* =============================================
+   PROJECTS & LEARNING JOURNEY SECTION
+   ============================================= */
+
+.projects {
+  position: relative;
+  width: 100%;
+  padding: 100px 5% 120px;
+  background: #060614; /* Match the skills section background */
+  color: #fff;
+  z-index: 1;
+}
+
+.projects__container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+/* ── Section Headers ── */
+.projects__section {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.projects__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.projects__title {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #c4d2ff;
+  letter-spacing: 0.02em;
+}
+
+.projects__view-all {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: #6c8cff;
+  text-decoration: none;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.projects__view-all:hover {
+  color: #a477ff;
+}
+
+/* =============================================
+   FEATURED PROJECTS CARDS
+   ============================================= */
+
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  border-color: rgba(108, 140, 255, 0.3);
+}
+
+.project-card__image-placeholder {
+  width: 100%;
+  height: 160px;
+  position: relative;
+  /* Dark overlay to match theme */
+}
+
+.project-card__image-placeholder::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(6, 6, 20, 1), transparent);
+}
+
+.project-card__content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: #080816; /* Slightly darker than section bg */
+}
+
+.project-card__title {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  margin: 0;
+}
+
+.project-card__tech {
+  font-size: 0.85rem;
+  color: #8fa1da;
+  margin: 0;
+}
+
+/* =============================================
+   DIVIDER
+   ============================================= */
+.projects__divider {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(90deg, transparent, rgba(108, 140, 255, 0.3), transparent);
+}
+
+/* =============================================
+   LEARNING JOURNEY
+   ============================================= */
+
+.learning-journey {
+  position: relative;
+  width: 100%;
+  padding: 60px 0;
+  display: flex;
+  align-items: center;
+}
+
+/* The glowing connecting line */
+.learning-journey__path {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  right: 5%;
+  height: 2px;
+  transform: translateY(-50%);
+  background: linear-gradient(90deg, transparent, #6c8cff, #a477ff, transparent);
+  box-shadow: 0 0 15px rgba(108, 140, 255, 0.5);
+  z-index: 0;
+}
+
+.learning-journey__nodes {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.journey-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.journey-node__icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #0b0f24;
+  border: 2px solid #6c8cff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #fff;
+  box-shadow: 0 0 20px rgba(108, 140, 255, 0.4), inset 0 0 10px rgba(108, 140, 255, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.journey-node:hover .journey-node__icon {
+  transform: scale(1.15);
+  box-shadow: 0 0 30px rgba(164, 119, 255, 0.6), inset 0 0 15px rgba(164, 119, 255, 0.4);
+  border-color: #a477ff;
+}
+
+.journey-node__title {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #c4d2ff;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+
+@media (max-width: 1024px) {
+  .projects__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Make learning journey vertical on mobile */
+  .learning-journey {
+    padding: 20px 0;
+    flex-direction: column;
+  }
+
+  .learning-journey__path {
+    top: 5%;
+    bottom: 5%;
+    left: 50%;
+    right: auto;
+    width: 2px;
+    height: auto;
+    transform: translateX(-50%);
+    background: linear-gradient(180deg, transparent, #6c8cff, #a477ff, transparent);
+  }
+
+  .learning-journey__nodes {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .journey-node {
+    /* Reset the alternating wave transform for mobile */
+    transform: none !important; 
+    flex-direction: row;
+    justify-content: flex-start;
+    padding-left: 20px;
+    width: 200px;
+    margin: 0 auto;
+  }
+}
+
+/* =============================================
+   LIGHT THEME OVERRIDES
+   ============================================= */
+[data-theme='light'] .projects {
+  background: #f0f4ff;
+  color: #1a1a24;
+}
+[data-theme='light'] .projects__title {
+  color: #0056b3;
+}
+[data-theme='light'] .project-card {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+[data-theme='light'] .project-card:hover {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  border-color: rgba(108, 140, 255, 0.5);
+}
+[data-theme='light'] .project-card__image-placeholder::after {
+  background: linear-gradient(to top, rgba(240, 244, 255, 1), transparent);
+}
+[data-theme='light'] .project-card__content {
+  background: rgba(240, 244, 255, 0.8);
+}
+[data-theme='light'] .project-card__title {
+  color: #1a1a24;
+}
+[data-theme='light'] .project-card__tech {
+  color: #555;
+}
+[data-theme='light'] .journey-node__icon {
+  background: #f0f4ff;
+  color: #0056b3;
+}
+[data-theme='light'] .journey-node__title {
+  color: #334155;
+}
+[data-theme='light'] .projects__divider {
+  background: linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.1), transparent);
+}
+[data-theme='light'] .projects__view-all {
+  color: #0056b3;
+}
+[data-theme='light'] .projects__view-all:hover {
+  color: #003d82;
+}

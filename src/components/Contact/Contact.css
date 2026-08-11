@@ -1,0 +1,262 @@
+/* =============================================
+   CONTACT SECTION
+   ============================================= */
+.contact {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-image: url('/contact-bg-light.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 80px 20px;
+}
+
+[data-theme='dark'] .contact {
+  background-image: url('/contact-bg-dark.jpg');
+}
+
+/* Soft radial gradient to ensure text readability without creating black boxes on the edges */
+.contact::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    transparent 20%,
+    rgba(4, 4, 12, 0.4) 60%,
+    rgba(4, 4, 12, 0.8) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Light theme gradient adjustments */
+[data-theme='light'] .contact::before {
+  background: radial-gradient(
+    circle at center,
+    transparent 20%,
+    rgba(240, 244, 255, 0.4) 60%,
+    rgba(240, 244, 255, 0.8) 100%
+  );
+}
+
+.contact__container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 0 5%; /* Gives it some breathing room from the very edges */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+/* =============================================
+   LEFT SIDE: CONNECT & LINKS
+   ============================================= */
+.contact__left {
+  flex: 1;
+  max-width: 400px;
+}
+
+.contact__title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+  color: #82b1ff;
+}
+
+[data-theme='light'] .contact__title {
+  color: #0056b3;
+}
+
+.contact__subtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  color: #f1f5f9;
+  line-height: 1.6;
+  margin: 0 0 32px 0;
+}
+
+[data-theme='light'] .contact__subtitle {
+  color: #334155;
+}
+
+.contact__socials {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.contact__social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(14, 14, 30, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+[data-theme='light'] .contact__social-link {
+  background: rgba(255, 255, 255, 0.8);
+  border-color: rgba(0, 0, 0, 0.1);
+  color: #333;
+}
+
+.contact__social-link:hover {
+  transform: translateY(-4px);
+  background: #6c8cff;
+  border-color: #6c8cff;
+  color: #fff;
+  box-shadow: 0 10px 20px rgba(108, 140, 255, 0.3);
+}
+
+.contact__social-link--youtube:hover {
+  background: #ff0000;
+  border-color: #ff0000;
+  box-shadow: 0 10px 20px rgba(255, 0, 0, 0.3);
+}
+
+.contact__social-link--linkedin:hover {
+  background: #0077b5;
+  border-color: #0077b5;
+  box-shadow: 0 10px 20px rgba(0, 119, 181, 0.3);
+}
+
+.contact__resume-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #42c9ff, #668fff);
+  color: #000;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 143, 255, 0.3);
+}
+
+.contact__resume-arrow {
+  transition: transform 0.3s ease;
+}
+
+.contact__resume-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(102, 143, 255, 0.5);
+}
+
+.contact__resume-btn:hover .contact__resume-arrow {
+  transform: translateX(4px);
+}
+
+/* =============================================
+   RIGHT SIDE: HANDWRITTEN NOTE
+   ============================================= */
+.contact__right {
+  flex: 1;
+  max-width: 400px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.contact__note {
+  font-family: 'Caveat', cursive;
+  font-size: 2.2rem;
+  line-height: 1.4;
+  color: #fff;
+  transform: rotate(-3deg);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme='light'] .contact__note {
+  color: #1a1a2e;
+  text-shadow: none;
+}
+
+.contact__note p {
+  margin: 0 0 4px 0;
+}
+
+.contact__signature-block {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 16px;
+  padding-right: 20px;
+}
+
+.contact__signature-name {
+  font-size: 2rem;
+  color: #a477ff;
+}
+
+[data-theme='light'] .contact__signature-name {
+  color: #668fff;
+}
+
+.contact__scribble {
+  color: #a477ff;
+  opacity: 0.8;
+}
+
+[data-theme='light'] .contact__scribble {
+  color: #0056b3;
+}
+
+/* =============================================
+   RESPONSIVE DESIGN
+   ============================================= */
+@media (max-width: 900px) {
+  .contact__container {
+    flex-direction: column;
+    text-align: center;
+    gap: 200px; /* Leave space for the character in the middle */
+  }
+
+  .contact__left, .contact__right {
+    max-width: 100%;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .contact__socials {
+    justify-content: center;
+  }
+
+  .contact__note {
+    text-align: center;
+    transform: rotate(0);
+  }
+
+  .contact__signature-block {
+    justify-content: center;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact__title {
+    font-size: 2.2rem;
+  }
+  .contact__note {
+    font-size: 1.8rem;
+  }
+  .contact__container {
+    gap: 250px; /* More space for smaller screens where background focuses center */
+  }
+}
