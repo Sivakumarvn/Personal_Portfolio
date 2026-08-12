@@ -53,13 +53,13 @@ export const Contact: React.FC = () => {
             <a href="#" aria-label="Email" className="contact__social-link">
               <MailIcon />
             </a>
-            <a href="#" aria-label="LinkedIn" className="contact__social-link contact__social-link--linkedin">
+            <a href="https://www.linkedin.com/in/sivakumar-mern" aria-label="LinkedIn" className="contact__social-link contact__social-link--linkedin">
               <LinkedInIcon />
             </a>
-            <a href="#" aria-label="GitHub" className="contact__social-link contact__social-link--github">
+            <a href="https://github.com/Sivakumarvn" aria-label="GitHub" className="contact__social-link contact__social-link--github">
               <GitHubIcon />
             </a>
-            <a href="#" aria-label="YouTube" className="contact__social-link contact__social-link--youtube">
+            <a href="https://www.youtube.com/c/VinveliNokki" aria-label="YouTube" className="contact__social-link contact__social-link--youtube">
               <YouTubeIcon />
             </a>
           </div>
