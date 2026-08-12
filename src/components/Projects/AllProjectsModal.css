@@ -181,7 +181,7 @@
   align-items: flex-start;
   gap: 12px;
   font-size: 0.9rem;
-  color: #aebce5;
+  color: #9fadd6;
   line-height: 1.4;
 }
 
@@ -317,10 +317,10 @@
   color: #1a1a24;
 }
 [data-theme='light'] .elaborated-card__desc {
-  color: #334155;
+  color: #364253;
 }
 [data-theme='light'] .elaborated-card__tag {
-  background: rgba(108, 140, 255, 0.1);
+  background: rgba(99, 102, 112, 0.884);
   color: #0056b3;
 }
 [data-theme='light'] .elaborated-card__btn {
@@ -336,4 +336,21 @@
 }
 [data-theme='light'] .elaborated-card__btn--primary:hover {
   background: #003d82;
+}
+
+[data-theme='light'] .modal-btn--outline:hover {
+ background: rgba(240, 244, 255, 0.3);
+  border-color: #c4d2ff;
+  color: #0f0c0c;
+}
+
+[data-theme='light'] .modal-btn--outline {
+  background: rgba(240, 244, 255, 0.9);
+  border-color: #c4d2ff;
+  color: #796060;
+}
+[data-theme='light'] .modal-btn--primary {
+  background: linear-gradient(135deg, #38BDF8 10%, #6366F1 100%);
+  color: #ececec;
+  border: none;
 }

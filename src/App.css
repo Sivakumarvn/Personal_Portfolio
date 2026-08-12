@@ -7,7 +7,7 @@ body {
 }
 
 [data-theme='light'] body {
-  background-color: #e2e8f0;
+  background-color: #c2ccda;
 }
 
 .counter {
@@ -235,6 +235,12 @@ section.contact {
   overflow: hidden;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
   transition: box-shadow 0.3s ease;
+}
+
+section.contact {
+  margin-bottom: 0;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 [data-theme='light'] section.about,

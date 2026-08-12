@@ -26,7 +26,7 @@
 /* ── Name ── */
 .hero-name {
   margin: 0 0 1rem;
-  font-size: clamp(2.8rem, 8vw, 6.5rem);
+  font-size: clamp(2rem, 7.5vw, 5.8rem);
   font-weight: 900;
   letter-spacing: -0.02em;
   line-height: 1.05;
